@@ -603,10 +603,12 @@ If you find this repository or our paper useful, please consider **starring** th
 
 ```bibtex
 @inproceedings{dong2026havln,
-  title={{HA-VLN 2.0: An Open Benchmark and Leaderboard for Human-Aware Navigation in Discrete and Continuous Environments with Dynamic Multi-Human Interactions}},
-  author={Dong, Yifei and Wu, Fengyi and He, Qi and Kong, Lingdong and Li, Heng and Li, Minghan and Cheng, Zebang and Zhou, Yuxuan and Sun, Jingdong and Dai, Qi and Hauptmann, Alexander G. and Cheng, Zhi-Qi},
-  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems},
+  title={{HA-VLN} 2.0: An open benchmark and leaderboard for human-aware navigation in discrete and continuous environments with dynamic multi-human interactions},
+  author={Dong, Yifei and Wu, Fengyi and He, Qi and Kong, Lingdong and Li, Heng and Li, Minghan and Cheng, Zebang and Zhou, Yuxuan and Sun, Jingdong and Dai, Qi and others},
+  booktitle={2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages={13699--13706},
   year={2026},
+  organization={IEEE},
   url={https://arxiv.org/abs/2503.14229}
 }
 ```
