@@ -412,6 +412,7 @@ SIMULATOR:
 ## 🌆 Human-Scene Fusion
 
 We use nine cameras to annotate any anomalies, such as levitation or model clipping, in humans added to the scene. Check details in [scripts/human_scene_fusion.py](scripts/human_scene_fusion.py).
+<details>
 - **Inspired by:** Real-world **3D skeleton tracking** techniques.
 - **Setup:**
   - **9 RGB cameras** surround each human model to refine **position & orientation**.
@@ -419,6 +420,7 @@ We use nine cameras to annotate any anomalies, such as levitation or model clipp
 - **Camera Angles:**
   - **8 side cameras:** $\theta_{\text{lr}}^{i} = \frac{\pi i}{8}$, alternate **up/down tilt**.
   - **1 overhead camera:** $\theta_{\text{ud}}^{9} = \frac{\pi}{2}$.
+</details>
 
 To reproduce the [**Multi-view human annotation videos**](https://drive.google.com/drive/folders/1XvGHgLJ0MFDNY_k_iVwE_oGpfBfBaZif?usp=sharing), run the following script:
 ```bash
