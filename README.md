@@ -29,6 +29,9 @@
   <a href="https://huggingface.co/datasets/fly1113/HA-VLN" target="_blank">
     <img src="https://img.shields.io/badge/Huggingface-dataset-yellow">
   </a>
+  <a href="https://huggingface.co/datasets/fly1113/HA-VLN/tree/main/checkpoints" target="_blank">
+    <img src="https://img.shields.io/badge/Huggingface-model-orange">
+  </a>
   <a href="https://drive.google.com/drive/folders/1WrdsRSPp-xJkImZ3CnI7Ho90lnhzp5GR?usp=sharing" target="_blank">
     <img src="https://img.shields.io/badge/Googledrive-dataset-purple">
   </a>
