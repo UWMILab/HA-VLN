@@ -114,7 +114,7 @@ python3 /path/to/download_mp.py -o Data/scene_datasets --task_data habitat
 # After task-data download, press Ctrl-C at the main-dataset prompt.
 unzip Data/scene_datasets/v1/tasks/mp3d_habitat.zip -d Data/scene_datasets
 
-# 2. 1-Click download validation episodes, HAPS 2.0, annotations, and CMA weights
+# 2. 1-Click download validation episodes (no training split), HAPS 2.0, annotations, and CMA weights
 python scripts/download_hf.py --destination Data --target all
 
 # 3. Set up the released CMA baseline checkpoint
@@ -304,7 +304,7 @@ curl -fL --retry 3 \
 
 ---
 
-## 📥 Download Dataset
+## 📥 Full Dataset Download (Including Training Data)
 
 ### 1. Matterport3D Scene Meshes (`Data/scene_datasets`)
 
